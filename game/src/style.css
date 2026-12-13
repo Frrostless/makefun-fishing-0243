@@ -1,0 +1,36 @@
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 Georgia,serif;background:#10201c;color:#e8e2d0}
+header{display:flex;justify-content:space-between;align-items:center;padding:8px 16px;background:linear-gradient(90deg,#173a30,#0e2a33);border-bottom:3px solid #c9a44f}
+.brand{font-size:26px;letter-spacing:3px;color:#f2d98c}.brand span{font-size:13px;letter-spacing:0;color:#cfe3d8}.brand b{color:#7fe8a8}
+#hud{display:flex;gap:14px;font-size:13px}#hud b{color:#f2d98c;font-size:16px}
+main{display:grid;grid-template-columns:230px 1fr 250px;gap:10px;padding:10px}
+aside,section{background:#16302a;border:1px solid #2c544a;border-radius:10px;padding:10px}
+h2{margin:2px 0 8px;font-size:15px;color:#f2d98c;letter-spacing:1px}
+#waterList{display:grid;gap:4px;max-height:760px;overflow:auto}
+.water{display:flex;justify-content:space-between;gap:6px;padding:5px 8px;border-radius:6px;background:#1d4036;cursor:pointer;border:1px solid transparent}
+.water:hover{border-color:#c9a44f}.water.on{background:#27584a;border-color:#7fe8a8}.water.locked{opacity:.75}
+.water small{color:#a9c6b8}.water .cost{color:#f2d98c}
+canvas{width:100%;border-radius:8px;background:#274b5e;display:block}
+#gauges{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;margin-top:10px}
+.gauge label{font-size:12px;letter-spacing:1px;color:#cfe3d8}.gauge label span{color:#7fe8a8;font-weight:bold}
+.bar{position:relative;height:22px;background:linear-gradient(90deg,#3a6ea8 0 30%,#2e8a5a 30% 74%,#b84a3a 74% 100%);border-radius:6px;border:1px solid #0008}
+.bar .band{position:absolute;left:30.4%;width:43.5%;top:0;bottom:0;border:2px solid #b8ffd0;border-radius:4px}
+.needle{position:absolute;top:-4px;width:5px;height:30px;background:#fff;border:1px solid #000;border-radius:2px;left:47%}
+.bar.chain{background:#243a33}.bar.chain i{position:absolute;top:0;bottom:0;width:2px;background:#c9a44f}
+#chainFill{height:100%;width:0;background:linear-gradient(90deg,#c9a44f,#ffe89a);border-radius:6px;transition:width .2s}
+.scale{display:flex;justify-content:space-between;font-size:11px;color:#9db8a9}
+#actions{display:flex;gap:10px;align-items:center;margin-top:10px}
+button{background:#c9a44f;color:#1c1607;border:0;border-radius:8px;padding:10px 18px;font:bold 14px Georgia;cursor:pointer}
+button:hover{background:#e8c87a}button:active{background:#7fe8a8}
+#reelBtn{background:#2e8a5a;color:#eafff0}select{padding:9px;border-radius:8px;background:#1d4036;color:#e8e2d0;border:1px solid #2c544a}
+#msg{color:#cfe3d8;font-style:italic}
+#tabs{display:flex;gap:6px;margin-top:12px}#tabs button{background:#1d4036;color:#cfe3d8;padding:7px 14px}
+#tabs button.on{background:#c9a44f;color:#1c1607}
+#panel{margin-top:8px;max-height:300px;overflow:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+.card{background:#1d4036;border-radius:8px;padding:7px 9px;font-size:12.5px}.card b{color:#f2d98c}
+.card.unknown{opacity:.55}.card .r-rare{color:#6ab8e8}.card .r-epic{color:#c8a8f0}.card .r-mythic{color:#f2d98c}.card .r-uncommon{color:#5fd8c8}
+.card button{padding:3px 10px;font-size:12px;margin-top:4px}
+#questMini .q,#log div{padding:4px 0;border-bottom:1px dashed #2c544a;font-size:12.5px}
+.prog{height:6px;background:#243a33;border-radius:3px}.prog i{display:block;height:100%;background:#7fe8a8;border-radius:3px}
+footer{text-align:center;color:#9db8a9;padding:6px;font-size:12px}
+.legend-awake{border:1px solid #f2d98c;box-shadow:0 0 8px #c9a44f66}

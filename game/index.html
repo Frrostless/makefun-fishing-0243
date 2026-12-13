@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>REELBOUND — hold tension 35–85 to land fish and charge the Atlas Chain: in-band time upgrades rarity, unlocks waters and wakes legends; 324 fish, 24 waters, 36 legends, 96 quests, 48 gear</title>
+<link rel="stylesheet" href="src/style.css"></head>
+<body>
+<header>
+  <div class="brand">REELBOUND <span>hold tension <b>35–85</b> · land fish <i>and</i> charge the Atlas Chain</span></div>
+  <div id="hud"></div>
+</header>
+<main>
+  <aside id="waters"><h2>24 Waters <span id="waterCount"></span></h2><div id="waterList"></div></aside>
+  <section id="stage">
+    <canvas id="scene" width="880" height="520"></canvas>
+    <div id="gauges">
+      <div class="gauge"><label>LINE TENSION <span id="tensionVal">55</span> — band 35–85</label>
+        <div class="bar" id="tensionBar"><div class="band"></div><div class="needle" id="needle"></div></div>
+        <div class="scale"><span>0 slack · slip</span><span>35</span><span>85</span><span>115 snap</span></div></div>
+      <div class="gauge"><label>ATLAS CHAIN <span id="chainVal">0</span> <span id="chainFx"></span></label>
+        <div class="bar chain"><div id="chainFill"></div><i style="left:16%"></i><i style="left:33%"></i><i style="left:53%"></i><i style="left:80%"></i></div>
+        <div class="scale"><span>in-band time charges it</span><span>rare ×5.5 · unlock −65% · legends wake</span></div></div>
+    </div>
+    <div id="actions">
+      <button id="castBtn">CAST (Space)</button>
+      <button id="reelBtn">HOLD TO REEL</button>
+      <select id="baitSel" title="Bait"></select>
+      <span id="msg">Pick a water, cast, then hold/release to keep tension in the green band. In-band seconds charge the Chain.</span>
+    </div>
+    <nav id="tabs">
+      <button data-tab="atlas" class="on">Atlas · <span id="dexCount"></span></button>
+      <button data-tab="quests">Quests · 96</button>
+      <button data-tab="shop">Gear &amp; Boats · 48+8</button>
+      <button data-tab="legends">Legends · 36</button>
+    </nav>
+    <div id="panel"></div>
+  </section>
+  <aside id="side">
+    <h2>Expedition</h2><div id="expedition"></div>
+    <h2>Active quests</h2><div id="questMini"></div>
+    <h2>Catch log</h2><div id="log"></div>
+  </aside>
+</main>
+<footer>324 fish · 24 waters · 36 legends · 96 quests · 48 gear/baits · 8 boats · 8 weathers · 4 seasons · 36 achievements — keyboard: Space cast/reel, ←/→ water, 1–4 tabs, M mute. No network, save in your browser.</footer>
+<script type="module" src="src/ui.js"></script>
+</body></html>
